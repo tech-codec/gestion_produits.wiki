@@ -10,7 +10,7 @@
 ![formulaire_connexion_mobile](https://github.com/tech-codec/gestion_produits/assets/72146213/a6bd9467-ef97-4aa9-ba9c-5bcd05d1ed56)
 ![liste_vente_phone](https://github.com/tech-codec/gestion_produits/assets/72146213/6d34b1a6-b4a3-43ae-bf37-db02a8857757)
 ![creer_vente_phone](https://github.com/tech-codec/gestion_produits/assets/72146213/3e585fac-f942-40d9-9290-777905101cee)
-![formulaire_connexion_mobile](https://github.com/tech-codec/gestion_produits/assets/72146213/a6bd9467-ef97-4aa9-ba9c-5bcd05d1ed56)
+
 
 
 
